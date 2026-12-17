@@ -1,5 +1,9 @@
 # AI Code Reviewer
 
+## Live Demo
+
+[Open the AI Code Reviewer](https://ai-code-reviewer-black-iota.vercel.app)
+
 ## Project Purpose
 AI Code Reviewer is an automated AI-driven code review platform designed to perform intelligent code reviews on GitHub Pull Requests using FastAPI, Next.js, and Google Gemini AI.
 
